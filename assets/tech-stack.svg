@@ -120,7 +120,7 @@ aria-label="GitHub Tech Stack statistics"
                 y="180"
                 class="label"
             >
-                Jupyter Notebook
+                HTML
             </text>
 
             <rect
@@ -135,7 +135,7 @@ aria-label="GitHub Tech Stack statistics"
             <rect
                 x="185"
                 y="164"
-                width="178"
+                width="165"
                 height="18"
                 rx="9"
                 class="bar"
@@ -146,46 +146,12 @@ aria-label="GitHub Tech Stack statistics"
                 y="180"
                 class="percentage"
             >
-                43.4%
+                40.4%
             </text>
             
             <text
                 x="55"
                 y="223"
-                class="label"
-            >
-                HTML
-            </text>
-
-            <rect
-                x="185"
-                y="207"
-                width="410"
-                height="18"
-                rx="9"
-                class="track"
-            />
-
-            <rect
-                x="185"
-                y="207"
-                width="89"
-                height="18"
-                rx="9"
-                class="bar"
-            />
-
-            <text
-                x="615"
-                y="223"
-                class="percentage"
-            >
-                21.8%
-            </text>
-            
-            <text
-                x="55"
-                y="266"
                 class="label"
             >
                 CSS
@@ -193,6 +159,40 @@ aria-label="GitHub Tech Stack statistics"
 
             <rect
                 x="185"
+                y="207"
+                width="410"
+                height="18"
+                rx="9"
+                class="track"
+            />
+
+            <rect
+                x="185"
+                y="207"
+                width="106"
+                height="18"
+                rx="9"
+                class="bar"
+            />
+
+            <text
+                x="615"
+                y="223"
+                class="percentage"
+            >
+                26.0%
+            </text>
+            
+            <text
+                x="55"
+                y="266"
+                class="label"
+            >
+                JavaScript
+            </text>
+
+            <rect
+                x="185"
                 y="250"
                 width="410"
                 height="18"
@@ -203,7 +203,7 @@ aria-label="GitHub Tech Stack statistics"
             <rect
                 x="185"
                 y="250"
-                width="57"
+                width="59"
                 height="18"
                 rx="9"
                 class="bar"
@@ -214,7 +214,7 @@ aria-label="GitHub Tech Stack statistics"
                 y="266"
                 class="percentage"
             >
-                14.0%
+                14.6%
             </text>
             
             <text
@@ -222,7 +222,7 @@ aria-label="GitHub Tech Stack statistics"
                 y="309"
                 class="label"
             >
-                JavaScript
+                SCSS
             </text>
 
             <rect
@@ -237,7 +237,7 @@ aria-label="GitHub Tech Stack statistics"
             <rect
                 x="185"
                 y="293"
-                width="32"
+                width="46"
                 height="18"
                 rx="9"
                 class="bar"
@@ -248,7 +248,7 @@ aria-label="GitHub Tech Stack statistics"
                 y="309"
                 class="percentage"
             >
-                7.9%
+                11.3%
             </text>
             
             <text
@@ -271,7 +271,7 @@ aria-label="GitHub Tech Stack statistics"
             <rect
                 x="185"
                 y="336"
-                width="27"
+                width="31"
                 height="18"
                 rx="9"
                 class="bar"
@@ -282,41 +282,7 @@ aria-label="GitHub Tech Stack statistics"
                 y="352"
                 class="percentage"
             >
-                6.8%
-            </text>
-            
-            <text
-                x="55"
-                y="395"
-                class="label"
-            >
-                SCSS
-            </text>
-
-            <rect
-                x="185"
-                y="379"
-                width="410"
-                height="18"
-                rx="9"
-                class="track"
-            />
-
-            <rect
-                x="185"
-                y="379"
-                width="25"
-                height="18"
-                rx="9"
-                class="bar"
-            />
-
-            <text
-                x="615"
-                y="395"
-                class="percentage"
-            >
-                6.1%
+                7.8%
             </text>
             
 
@@ -428,7 +394,7 @@ aria-label="GitHub Tech Stack statistics"
     y="680"
     class="footer"
 >
-    Updated 2026-12-05 12:13 UTC
+    Updated 2026-12-06 12:21 UTC
 </text>
 
 <text
