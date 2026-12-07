@@ -3,20 +3,22 @@
   "repositories_analyzed": 25,
   "public_repositories": 25,
   "private_repositories": 0,
-  "generated_at": "2026-12-06 12:21 UTC",
+  "generated_at": "2026-12-07 13:49 UTC",
   "languages": {
+    "Jupyter Notebook": 478288,
     "HTML": 240349,
     "CSS": 154651,
     "JavaScript": 86614,
-    "SCSS": 67237,
-    "Python": 46228
+    "Python": 74395,
+    "SCSS": 67237
   },
   "language_percentages": {
-    "HTML": 40.39,
-    "CSS": 25.99,
-    "JavaScript": 14.56,
-    "SCSS": 11.3,
-    "Python": 7.77
+    "Jupyter Notebook": 43.42,
+    "HTML": 21.82,
+    "CSS": 14.04,
+    "JavaScript": 7.86,
+    "Python": 6.75,
+    "SCSS": 6.1
   },
   "technologies": {
     "Build Tools": {
@@ -221,19 +223,25 @@
       "name": "GerenciadorMercado",
       "private": false,
       "html_url": "https://github.com/Dnzer/GerenciadorMercado",
-      "languages": {}
+      "languages": {
+        "Python": 28167
+      }
     },
     {
       "name": "classif-Iris",
       "private": false,
       "html_url": "https://github.com/Dnzer/classif-Iris",
-      "languages": {}
+      "languages": {
+        "Jupyter Notebook": 316754
+      }
     },
     {
       "name": "cafe",
       "private": false,
       "html_url": "https://github.com/Dnzer/cafe",
-      "languages": {}
+      "languages": {
+        "Jupyter Notebook": 161534
+      }
     },
     {
       "name": "dataBase",
